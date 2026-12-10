@@ -18,8 +18,8 @@ const rest = computed(() => projects.filter((p) => !p.featured))
     :title="t({ en: 'Things I’ve built and shipped', id: 'Yang sudah saya bangun dan rilis' })"
     :lead="
       t({
-        en: 'Two production systems I built end-to-end — Reparty and an HRIS platform — plus a few smaller builds. Open any card for the story behind it.',
-        id: 'Dua sistem production yang saya bangun end-to-end — Reparty dan platform HRIS — plus beberapa build kecil lainnya. Buka kartunya buat lihat cerita di baliknya.',
+        en: 'Systems I built and shipped end to end, from Reparty and an HRIS platform to Kuras, plus a few smaller builds. Open any card for the story behind it.',
+        id: 'Sistem yang saya bangun dan rilis end to end, dari Reparty dan platform HRIS sampai Kuras, plus beberapa build kecil lainnya. Buka kartunya buat lihat cerita di baliknya.',
       })
     "
   >
@@ -34,7 +34,7 @@ const rest = computed(() => projects.filter((p) => !p.featured))
     <RevealItem>
       <div class="mt-16 mb-6 flex items-center gap-4">
         <h3 class="font-mono text-eyebrow tracking-[0.16em] text-ink-faint uppercase">
-          {{ t({ en: 'Also shipped — smaller builds & experiments', id: 'Juga dirilis — build & eksperimen yang lebih kecil' }) }}
+          {{ t({ en: 'Also shipped: smaller builds & experiments', id: 'Juga dirilis: build & eksperimen yang lebih kecil' }) }}
         </h3>
         <span class="h-px flex-1 bg-line" />
       </div>

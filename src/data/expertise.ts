@@ -5,8 +5,8 @@ export const expertise: Expertise[] = [
     icon: 'server',
     title: { en: 'Backend & APIs', id: 'Backend & API' },
     blurb: {
-      en: 'Production services that hold up under real business rules — not just CRUD.',
-      id: 'Service production yang tetap kokoh saat berhadapan dengan business rules beneran — bukan sekadar CRUD.',
+      en: 'Production services that hold up under real business rules, not just CRUD.',
+      id: 'Service production yang tetap kokoh saat berhadapan dengan business rules beneran, bukan sekadar CRUD.',
     },
     points: [
       {
@@ -49,8 +49,8 @@ export const expertise: Expertise[] = [
     icon: 'shield',
     title: { en: 'Security & Infrastructure', id: 'Keamanan & Infrastruktur' },
     blurb: {
-      en: 'Building it and running it — locked down and reproducible.',
-      id: 'Bangun sekaligus operasikan sendiri — terkunci rapat dan reproducible.',
+      en: 'Building it and running it, locked down and reproducible.',
+      id: 'Bangun sekaligus operasikan sendiri, terkunci rapat dan reproducible.',
     },
     points: [
       {

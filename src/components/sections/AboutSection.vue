@@ -24,8 +24,8 @@ import { t } from '@/i18n'
         <RevealItem :delay="80">
           <p class="mt-6 text-ink-muted leading-relaxed text-pretty">
             {{ t({
-              en: 'I’m based in Tangerang and I build production HRIS platforms end-to-end — NestJS services on one side, the Flutter app an employee opens every morning on the other. It’s the kind of work where attendance, leave and payroll can’t be “roughly right”: someone’s paycheck depends on the edge cases holding.',
-              id: 'Saya berbasis di Tangerang Selatan dan membangun platform HRIS production secara end-to-end — service NestJS di satu sisi, dan aplikasi Flutter yang dibuka karyawan tiap pagi di sisi lain. Ini tipe kerjaan di mana absensi, cuti, dan payroll nggak boleh cuma “kurang lebih benar”: gaji seseorang bergantung pada apakah edge case-nya benar-benar ke-handle.',
+              en: 'I’m based in Tangerang, and right now I’m the backend engineer behind Reparty, a social party app at Holywings where real money moves between hosts and guests. I own it end to end: the Laravel API, the payment and escrow flows on Xendit, the security around them, and the Docker infrastructure it all runs on. It’s the kind of work where a rounding error is not an option, because someone’s payout depends on the edge cases holding.',
+              id: 'Saya berbasis di Tangerang Selatan, dan saat ini jadi backend engineer di balik Reparty, aplikasi social party di Holywings tempat uang sungguhan berpindah antara host dan tamu. Saya pegang end to end: API Laravel, flow payment dan escrow di Xendit, keamanan di sekitarnya, sampai infrastruktur Docker tempat semuanya jalan. Ini tipe kerjaan di mana rounding error nggak ada tempatnya, karena payout seseorang bergantung pada apakah edge case-nya benar-benar ke-handle.',
             }) }}
           </p>
         </RevealItem>
@@ -33,8 +33,8 @@ import { t } from '@/i18n'
         <RevealItem :delay="160">
           <p class="mt-6 text-ink-muted leading-relaxed text-pretty">
             {{ t({
-              en: 'Most of that means working with what’s already there — integrating cleanly with legacy HR systems, keeping databases in sync, and treating correctness as the feature rather than an afterthought. I care less about the newest framework and more about the thing running reliably a year from now.',
-              id: 'Sebagian besar dari situ artinya kerja dengan yang sudah ada — integrasi rapi dengan sistem HR legacy, jaga database tetap sinkron, dan memperlakukan correctness sebagai fitur, bukan afterthought. Saya nggak terlalu ngejar framework terbaru; yang lebih saya pedulikan adalah sistem yang tetap jalan andal setahun ke depan.',
+              en: 'Before Reparty I built HRIS platforms end to end, NestJS services behind a Flutter app, where attendance and payroll had to be exact. A lot of that work is about fitting into what already exists: integrating cleanly with legacy systems, keeping databases in sync, and treating correctness as the feature rather than an afterthought. I care less about the newest framework and more about the thing still running reliably a year from now.',
+              id: 'Sebelum Reparty saya membangun platform HRIS secara end to end, service NestJS di belakang aplikasi Flutter, di mana absensi dan payroll harus presisi. Banyak dari kerjaan itu soal menyesuaikan diri dengan yang sudah ada: integrasi rapi dengan sistem legacy, jaga database tetap sinkron, dan memperlakukan correctness sebagai fitur, bukan afterthought. Saya nggak terlalu ngejar framework terbaru; yang lebih saya pedulikan adalah sistem yang tetap jalan andal setahun ke depan.',
             }) }}
           </p>
         </RevealItem>

@@ -89,7 +89,7 @@ function toWork() {
             :style="{ '--d': '220ms' }"
           >
             <span class="text-accent">Backend</span> Laravel · PostgreSQL
-            <span class="text-ink-faint/50">—</span>
+            <span class="text-ink-faint/50">·</span>
             <span class="text-accent">Infra</span> Docker · CI/CD
           </p>
 
