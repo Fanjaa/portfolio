@@ -25,7 +25,7 @@ import { t } from '@/i18n'
           <p class="mt-6 text-ink-muted leading-relaxed text-pretty">
             {{ t({
               en: 'I’m based in Tangerang, and right now I’m the backend engineer behind Reparty, a social party app at Holywings where real money moves between hosts and guests. I own it end to end: the Laravel API, the payment and escrow flows on Xendit, the security around them, and the Docker infrastructure it all runs on. It’s the kind of work where a rounding error is not an option, because someone’s payout depends on the edge cases holding.',
-              id: 'Saya berbasis di Tangerang Selatan, dan saat ini jadi backend engineer di balik Reparty, aplikasi social party di Holywings tempat uang sungguhan berpindah antara host dan tamu. Saya pegang end to end: API Laravel, flow payment dan escrow di Xendit, keamanan di sekitarnya, sampai infrastruktur Docker tempat semuanya jalan. Ini tipe kerjaan di mana rounding error nggak ada tempatnya, karena payout seseorang bergantung pada apakah edge case-nya benar-benar ke-handle.',
+              id: 'Saya berbasis di Kota Tangerang, dan saat ini jadi backend engineer di balik Reparty, aplikasi social party di Holywings tempat uang sungguhan berpindah antara host dan tamu. Saya pegang end to end: API Laravel, flow payment dan escrow di Xendit, keamanan di sekitarnya, sampai infrastruktur Docker tempat semuanya jalan. Ini tipe kerjaan di mana rounding error nggak ada tempatnya, karena payout seseorang bergantung pada apakah edge case-nya benar-benar ke-handle.',
             }) }}
           </p>
         </RevealItem>
