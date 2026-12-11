@@ -108,6 +108,7 @@ export const projects: Project[] = [
       { value: '2 OS', label: { en: 'macOS & Windows', id: 'macOS & Windows' } },
       { value: 'Dry-run', label: { en: 'Safe by default', id: 'Aman secara default' } },
     ],
+    image: '/projects/kuras.png',
     accent: '#e07a5f',
     featured: true,
     links: [
