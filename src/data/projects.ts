@@ -8,16 +8,16 @@ export const projects: Project[] = [
     year: '2026',
     status: 'Private',
     role: {
-      en: 'Backend Engineer: backend, infra, security, CMS',
-      id: 'Backend Engineer: backend, infra, keamanan, CMS',
+      en: 'Backend Developer: backend, infra, security, CMS',
+      id: 'Backend Developer: backend, infra, keamanan, CMS',
     },
     tagline: {
       en: 'A social party app where real money moves. I built the whole backend, from the API down to the infrastructure it runs on.',
       id: 'Aplikasi social party tempat uang beneran berputar. Saya bangun seluruh backend-nya, dari API sampai infrastruktur tempat semuanya jalan.',
     },
     problem: {
-      en: 'Reparty lets people host and join social parties, so money has to move safely (tickets, escrow, payouts), everything has to be realtime, and the whole thing has to be secure. All of it had to be designed, built, and operated by one backend engineer.',
-      id: 'Reparty bikin orang bisa nge-host dan join social party, jadi uang harus mengalir dengan aman (tiket, escrow, payout), semuanya harus realtime, dan sistemnya harus secure. Semua itu harus dirancang, dibangun, dan dioperasikan sendiri oleh satu backend engineer.',
+      en: 'Reparty lets people host and join social parties, so money has to move safely (tickets, escrow, payouts), everything has to be realtime, and the whole thing has to be secure. All of it had to be designed, built, and operated by one backend developer.',
+      id: 'Reparty bikin orang bisa nge-host dan join social party, jadi uang harus mengalir dengan aman (tiket, escrow, payout), semuanya harus realtime, dan sistemnya harus secure. Semua itu harus dirancang, dibangun, dan dioperasikan sendiri oleh satu backend developer.',
     },
     solution: {
       en: 'I built the full production backend (Laravel 13 / PostgreSQL): payments and escrow via Xendit, WhatsApp OTP auth, anti-oversell multi-tier ticketing, realtime chat over WebSocket, and layered security. Then I shipped and ran it myself: a Dockerized multi-env setup on a self-managed VPS with CI/CD, plus a Vue admin CMS. The only part I did not build is the Flutter mobile app.',
@@ -122,8 +122,8 @@ export const projects: Project[] = [
     year: '2025',
     status: 'Private',
     role: {
-      en: 'Mobile & Backend Engineer, NestJS + Flutter',
-      id: 'Mobile & Backend Engineer, NestJS + Flutter',
+      en: 'Mobile & Backend Developer, NestJS + Flutter',
+      id: 'Mobile & Backend Developer, NestJS + Flutter',
     },
     tagline: {
       en: 'Attendance, leave, and payroll for real employees, built end to end.',
@@ -177,7 +177,7 @@ export const projects: Project[] = [
     category: { en: 'Web App', id: 'Aplikasi Web' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'Search the movie universe with instant, dynamic results.',
       id: 'Jelajahi semesta film dengan hasil yang instan dan dinamis.',
@@ -215,7 +215,7 @@ export const projects: Project[] = [
     category: { en: 'Frontend', id: 'Frontend' },
     year: '2025',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'Pixel-perfect slicing with motion that earns its place.',
       id: 'Slicing pixel-perfect dengan animasi yang beneran fungsional, bukan sekadar hiasan.',
@@ -243,7 +243,7 @@ export const projects: Project[] = [
     category: { en: 'Landing Page', id: 'Landing Page' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'A club landing page built around news and events.',
       id: 'Landing page klub yang dibangun seputar berita dan acara.',
@@ -271,7 +271,7 @@ export const projects: Project[] = [
     category: { en: 'Web App', id: 'Aplikasi Web' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'A responsive AI chat interface wired to the Gemini API.',
       id: 'Interface chat AI yang responsive dan terhubung ke Gemini API.',
@@ -300,7 +300,7 @@ export const projects: Project[] = [
     category: { en: 'Frontend', id: 'Frontend' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'A pure-CSS responsive bento layout, built as a Frontend Mentor challenge.',
       id: 'Layout bento responsive dengan pure CSS, dikerjakan sebagai challenge Frontend Mentor.',

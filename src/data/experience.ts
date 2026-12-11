@@ -3,15 +3,15 @@ import type { ExperienceItem } from './types'
 export const experience: ExperienceItem[] = [
   {
     company: 'Holywings Group',
-    role: { en: 'Backend Engineer, Reparty', id: 'Backend Engineer, Reparty' },
+    role: { en: 'Backend Developer, Reparty', id: 'Backend Developer, Reparty' },
     location: { en: 'South Tangerang', id: 'Tangerang Selatan' },
     period: 'Apr 2026 – Present',
     current: true,
     logo: '/hwg-logo.png',
     logoTheme: 'dark',
     summary: {
-      en: 'Backend engineer for Reparty, building the entire backend, infrastructure, security, and admin CMS end to end.',
-      id: 'Backend engineer untuk Reparty, bangun seluruh backend, infrastructure, security, dan CMS admin secara end to end.',
+      en: 'Backend developer for Reparty, building the entire backend, infrastructure, security, and admin CMS end to end.',
+      id: 'Backend developer untuk Reparty, bangun seluruh backend, infrastructure, security, dan CMS admin secara end to end.',
     },
     points: [
       {

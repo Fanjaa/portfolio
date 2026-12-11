@@ -4,7 +4,7 @@ export const profile = {
   name: 'Muhammad Irfannurroja',
   shortName: 'Fanja',
   initials: 'MI',
-  roles: ['Backend Engineer', 'Infrastructure', 'Security'],
+  roles: ['Backend Developer', 'Infrastructure', 'Security'],
   location: { en: 'Tangerang, Indonesia', id: 'Kota Tangerang, Indonesia' },
   timezone: 'GMT+7',
   currentCompany: 'Holywings Group',
@@ -15,14 +15,14 @@ export const profile = {
     en: 'Open to select roles & freelance',
     id: 'Terbuka untuk role terpilih & freelance',
   },
-  currentRole: { en: 'Backend Engineer', id: 'Backend Engineer' },
+  currentRole: { en: 'Backend Developer', id: 'Backend Developer' },
   headline: {
     en: 'I build the systems companies actually run on.',
     id: 'Saya membangun sistem yang benar-benar dijalankan perusahaan.',
   },
   intro: {
-    en: 'A backend engineer from Tangerang who builds and runs production systems from end to end: Laravel APIs, payment escrow, layered security, and the Docker infrastructure they live on. Right now I’m the backend engineer behind Reparty, a social party app where real money moves, so there’s no room to get the details wrong.',
-    id: 'Backend engineer dari Tangerang yang membangun sekaligus menjalankan sistem produksi dari hulu ke hilir: API Laravel, escrow pembayaran, keamanan berlapis, sampai infrastruktur Docker tempat semuanya berjalan. Saat ini saya backend engineer di balik Reparty, aplikasi social party tempat uang sungguhan berpindah, jadi nggak ada ruang buat salah di detail.',
+    en: 'A backend developer from Tangerang who builds and runs production systems from end to end: Laravel APIs, payment escrow, layered security, and the Docker infrastructure they live on. Right now I’m the backend developer behind Reparty, a social party app where real money moves, so there’s no room to get the details wrong.',
+    id: 'Backend developer dari Tangerang yang membangun sekaligus menjalankan sistem produksi dari hulu ke hilir: API Laravel, escrow pembayaran, keamanan berlapis, sampai infrastruktur Docker tempat semuanya berjalan. Saat ini saya backend developer di balik Reparty, aplikasi social party tempat uang sungguhan berpindah, jadi nggak ada ruang buat salah di detail.',
   },
 } as const
 
