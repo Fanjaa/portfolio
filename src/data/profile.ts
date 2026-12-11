@@ -29,8 +29,8 @@ export const profile = {
 export const socials: SocialLink[] = [
   { label: 'GitHub', handle: 'Fanjaa', href: 'https://github.com/Fanjaa', icon: 'github' },
   { label: 'LinkedIn', handle: 'in/fanjaaa', href: 'https://www.linkedin.com/in/fanjaaa/', icon: 'linkedin' },
-  { label: 'X', handle: '@fanjaaa_', href: 'https://x.com/fanjaaa_', icon: 'x' },
-  { label: 'Instagram', handle: '@fanjaaa_', href: 'https://instagram.com/fanjaaa_', icon: 'instagram' },
+  { label: 'Instagram', handle: '@fanja.dev', href: 'https://instagram.com/fanja.dev', icon: 'instagram' },
+  { label: 'TikTok', handle: '@fanja.dev', href: 'https://www.tiktok.com/@fanja.dev', icon: 'tiktok' },
 ]
 
 export const nav: NavItem[] = [
