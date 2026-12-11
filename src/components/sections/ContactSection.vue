@@ -33,8 +33,8 @@ onBeforeUnmount(() => clearTimeout(resetTimer))
     index="08"
     :title="{ en: 'Let’s build something that has to work.', id: 'Yuk bangun sesuatu yang memang harus jalan.' }"
     :lead="{
-      en: 'Recruiters, founders and CTOs — if you need software where correctness isn’t optional, I’m the person you want owning it end to end.',
-      id: 'Recruiter, founder, dan CTO — kalau Anda butuh software yang correctness-nya bukan opsional, saya orang yang tepat buat pegang itu end-to-end.',
+      en: 'Recruiters, founders, and CTOs: if you need software where correctness is not optional, I’m the person you want owning it end to end.',
+      id: 'Recruiter, founder, dan CTO: kalau Anda butuh software yang correctness-nya bukan opsional, saya orang yang tepat buat pegang itu end to end.',
     }"
   >
     <div class="card overflow-hidden p-7 sm:p-10 md:p-12">

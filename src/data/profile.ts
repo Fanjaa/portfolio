@@ -4,8 +4,8 @@ export const profile = {
   name: 'Muhammad Irfannurroja',
   shortName: 'Fanja',
   initials: 'MI',
-  roles: ['Backend Engineer', 'Infrastructure', 'Security'],
-  location: { en: 'Tangerang, Indonesia', id: 'Tangerang Selatan, Indonesia' },
+  roles: ['Backend Developer', 'Infrastructure', 'Security'],
+  location: { en: 'Tangerang, Indonesia', id: 'Kota Tangerang, Indonesia' },
   timezone: 'GMT+7',
   currentCompany: 'Holywings Group',
   email: 'Irfannurroja28@gmail.com',
@@ -15,22 +15,22 @@ export const profile = {
     en: 'Open to select roles & freelance',
     id: 'Terbuka untuk role terpilih & freelance',
   },
-  currentRole: { en: 'Backend Engineer', id: 'Backend Engineer' },
+  currentRole: { en: 'Backend Developer', id: 'Backend Developer' },
   headline: {
     en: 'I build the systems companies actually run on.',
     id: 'Saya membangun sistem yang benar-benar dijalankan perusahaan.',
   },
   intro: {
-    en: 'A backend engineer from Tangerang who builds and runs production systems end-to-end — Laravel APIs, payment escrow, layered security, and the Docker infrastructure they live on. Right now I’m the backend engineer behind Reparty, a social party app where real money moves and correctness isn’t optional.',
-    id: 'Backend engineer dari Tangerang yang membangun sekaligus menjalankan sistem produksi secara end-to-end — API Laravel, escrow pembayaran, keamanan berlapis, hingga infrastruktur Docker tempat semuanya berjalan. Saat ini saya backend engineer di balik Reparty, aplikasi social party tempat uang sungguhan berpindah dan ketelitian bukan sekadar pilihan.',
+    en: 'A backend developer from Tangerang who builds and runs production systems from end to end: Laravel APIs, payment escrow, layered security, and the Docker infrastructure they live on. Right now I’m the backend developer behind Reparty, a social party app where real money moves, so there’s no room to get the details wrong.',
+    id: 'Backend developer dari Tangerang yang membangun sekaligus menjalankan sistem produksi dari hulu ke hilir: API Laravel, escrow pembayaran, keamanan berlapis, sampai infrastruktur Docker tempat semuanya berjalan. Saat ini saya backend developer di balik Reparty, aplikasi social party tempat uang sungguhan berpindah, jadi nggak ada ruang buat salah di detail.',
   },
 } as const
 
 export const socials: SocialLink[] = [
   { label: 'GitHub', handle: 'Fanjaa', href: 'https://github.com/Fanjaa', icon: 'github' },
   { label: 'LinkedIn', handle: 'in/fanjaaa', href: 'https://www.linkedin.com/in/fanjaaa/', icon: 'linkedin' },
-  { label: 'X', handle: '@fanjaaa_', href: 'https://x.com/fanjaaa_', icon: 'x' },
-  { label: 'Instagram', handle: '@fanjaaa_', href: 'https://instagram.com/fanjaaa_', icon: 'instagram' },
+  { label: 'Instagram', handle: '@fanja.dev', href: 'https://instagram.com/fanja.dev', icon: 'instagram' },
+  { label: 'TikTok', handle: '@fanja.dev', href: 'https://www.tiktok.com/@fanja.dev', icon: 'tiktok' },
 ]
 
 export const nav: NavItem[] = [

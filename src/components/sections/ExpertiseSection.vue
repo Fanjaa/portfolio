@@ -12,8 +12,8 @@ import { t } from '@/i18n'
     index="02"
     :title="{ en: 'What I actually do', id: 'Yang benar-benar saya kerjakan' }"
     :lead="{
-      en: 'Four areas I own in production — where the details are the whole job.',
-      id: 'Empat area yang saya pegang penuh di production — di sinilah detail justru jadi inti kerjaannya.',
+      en: 'Four areas I own in production, where the details are the whole job.',
+      id: 'Empat area yang saya pegang penuh di production, di sinilah detail justru jadi inti kerjaannya.',
     }"
   >
     <div class="grid gap-5 sm:grid-cols-2 sm:gap-6">

@@ -5,6 +5,7 @@ export type IconName =
   | 'linkedin'
   | 'x'
   | 'instagram'
+  | 'tiktok'
   | 'mail'
   | 'arrow-up-right'
   | 'arrow-right'

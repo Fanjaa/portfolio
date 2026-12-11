@@ -8,8 +8,8 @@ export const principles: Principle[] = [
       id: 'Kerjakan tuntas end-to-end',
     },
     body: {
-      en: 'I own the path from the container and the database query all the way to the security header on the response. On Reparty that meant backend, infra, security and the admin CMS — everything except the mobile app.',
-      id: 'Saya pegang seluruh jalurnya, mulai dari container dan query database sampai ke security header di response. Di Reparty itu berarti backend, infra, security, dan admin CMS — semuanya kecuali aplikasi mobile.',
+      en: 'I own the path from the container and the database query all the way to the security header on the response. On Reparty that meant backend, infra, security, and the admin CMS, everything except the mobile app.',
+      id: 'Saya pegang seluruh jalurnya, mulai dari container dan query database sampai ke security header di response. Di Reparty itu berarti backend, infra, security, dan admin CMS, semuanya kecuali aplikasi mobile.',
     },
   },
   {
@@ -19,7 +19,7 @@ export const principles: Principle[] = [
       id: 'Uang nggak kenal rounding error',
     },
     body: {
-      en: 'When funds sit in escrow and get released to hosts, the edge cases *are* the feature. Money-conservation invariants, reconciliation and idempotency come before anything clever.',
+      en: 'When funds sit in escrow and get released to hosts, the edge cases are the feature. Money-conservation invariants, reconciliation, and idempotency come before anything clever.',
       id: 'Saat dana ngendap di escrow lalu di-release ke host, justru edge case itulah fiturnya. Money-conservation invariant, reconciliation, dan idempotency saya dahulukan sebelum hal-hal yang keliatan pintar.',
     },
   },
@@ -30,8 +30,8 @@ export const principles: Principle[] = [
       id: 'Anggap selalu ada yang mau nge-hack',
     },
     body: {
-      en: 'HMAC signing, RBAC, race-condition guards and append-only audit logs aren’t extras — they’re the default posture for anything touching money or identity.',
-      id: 'HMAC signing, RBAC, guard race condition, dan audit log append-only bukan fitur tambahan — itu posture default buat apa pun yang menyentuh uang atau identitas.',
+      en: 'HMAC signing, RBAC, race-condition guards, and append-only audit logs aren’t extras. They’re the default posture for anything touching money or identity.',
+      id: 'HMAC signing, RBAC, guard race condition, dan audit log append-only bukan fitur tambahan. Itu posture default buat apa pun yang menyentuh uang atau identitas.',
     },
   },
   {

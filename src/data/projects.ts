@@ -8,40 +8,40 @@ export const projects: Project[] = [
     year: '2026',
     status: 'Private',
     role: {
-      en: 'Backend Engineer — backend, infra, security & CMS',
-      id: 'Backend Engineer — backend, infra, keamanan & CMS',
+      en: 'Backend Developer: backend, infra, security, CMS',
+      id: 'Backend Developer: backend, infra, keamanan, CMS',
     },
     tagline: {
-      en: 'A social party app where real money moves — the entire backend, from the API to the infrastructure it runs on.',
-      id: 'Aplikasi social party tempat uang beneran berputar — seluruh backend-nya, dari API sampai infrastructure tempat semuanya jalan.',
+      en: 'A social party app where real money moves. I built the whole backend, from the API down to the infrastructure it runs on.',
+      id: 'Aplikasi social party tempat uang beneran berputar. Saya bangun seluruh backend-nya, dari API sampai infrastruktur tempat semuanya jalan.',
     },
     problem: {
-      en: 'Reparty lets people host and join social parties, so money has to move safely (tickets, escrow, payouts), everything has to be realtime, and the whole thing has to be secure — and all of it had to be designed, built and operated by one backend engineer.',
-      id: 'Reparty bikin orang bisa nge-host dan join social party, jadi uang harus mengalir dengan aman (tiket, escrow, payout), semuanya harus realtime, dan sistemnya harus secure — dan semua itu harus dirancang, dibangun, dan dioperasikan sendiri oleh satu backend engineer.',
+      en: 'Reparty lets people host and join social parties, so money has to move safely (tickets, escrow, payouts), everything has to be realtime, and the whole thing has to be secure. All of it had to be designed, built, and operated by one backend developer.',
+      id: 'Reparty bikin orang bisa nge-host dan join social party, jadi uang harus mengalir dengan aman (tiket, escrow, payout), semuanya harus realtime, dan sistemnya harus secure. Semua itu harus dirancang, dibangun, dan dioperasikan sendiri oleh satu backend developer.',
     },
     solution: {
-      en: 'I built the full production backend (Laravel 13 / PostgreSQL): payments & escrow via Xendit, WhatsApp OTP auth, anti-oversell multi-tier ticketing, realtime chat over WebSocket, and layered security. Then I shipped and ran it — Dockerized multi-env on a self-managed VPS with CI/CD — plus a Vue admin CMS. The only part I didn’t build is the Flutter mobile app.',
-      id: 'Saya bangun seluruh backend production-nya (Laravel 13 / PostgreSQL): payment & escrow lewat Xendit, auth WhatsApp OTP, ticketing multi-tier anti-oversell, chat realtime lewat WebSocket, dan security berlapis. Lalu saya deploy dan operasikan sendiri — Dockerized multi-env di VPS yang saya kelola sendiri dengan CI/CD — plus CMS admin pakai Vue. Satu-satunya bagian yang bukan saya yang bangun adalah aplikasi mobile Flutter.',
+      en: 'I built the full production backend (Laravel 13 / PostgreSQL): payments and escrow via Xendit, WhatsApp OTP auth, anti-oversell multi-tier ticketing, realtime chat over WebSocket, and layered security. Then I shipped and ran it myself: a Dockerized multi-env setup on a self-managed VPS with CI/CD, plus a Vue admin CMS. The only part I did not build is the Flutter mobile app.',
+      id: 'Saya bangun seluruh backend production-nya (Laravel 13 / PostgreSQL): payment dan escrow lewat Xendit, auth WhatsApp OTP, ticketing multi-tier anti-oversell, chat realtime lewat WebSocket, dan security berlapis. Lalu saya deploy dan operasikan sendiri: setup Docker multi-env di VPS yang saya kelola sendiri dengan CI/CD, plus CMS admin pakai Vue. Satu-satunya bagian yang bukan saya yang bangun adalah aplikasi mobile Flutter.',
     },
     highlights: [
       {
-        en: 'Party escrow via Xendit — funds held until a party ends, released to hosts with dynamic fees, guarded by money-conservation invariants & auto-reconciliation',
-        id: 'Escrow party lewat Xendit — dana ditahan sampai party selesai, di-release ke host dengan fee dinamis, dijaga money-conservation invariant & auto-reconciliation',
+        en: 'Party escrow via Xendit: funds held until a party ends, then released to hosts with dynamic fees, guarded by money-conservation invariants and auto-reconciliation',
+        id: 'Escrow party lewat Xendit: dana ditahan sampai party selesai, lalu di-release ke host dengan fee dinamis, dijaga money-conservation invariant dan auto-reconciliation',
       },
       {
-        en: 'HMAC-SHA256 request signing, RBAC, and append-only PostgreSQL-trigger audit logs — tamper-evident even with database access',
-        id: 'HMAC-SHA256 request signing, RBAC, dan audit log append-only berbasis trigger PostgreSQL — tamper-evident bahkan kalau punya akses ke database',
+        en: 'HMAC-SHA256 request signing, RBAC, and append-only PostgreSQL-trigger audit logs that stay tamper-evident even with database access',
+        id: 'HMAC-SHA256 request signing, RBAC, dan audit log append-only berbasis trigger PostgreSQL yang tetap tamper-evident bahkan kalau punya akses ke database',
       },
       {
-        en: 'Race-condition guards (row locking + partial unique indexes) on every money & ticket flow — anti oversell and double-charge',
-        id: 'Guard race condition (row locking + partial unique index) di setiap flow uang & tiket — anti oversell dan double-charge',
+        en: 'Race-condition guards (row locking and partial unique indexes) on every money and ticket flow, so no oversell and no double-charge',
+        id: 'Guard race condition (row locking dan partial unique index) di setiap flow uang dan tiket, jadi anti oversell dan double-charge',
       },
       {
-        en: 'Self-managed infra: 7-container Docker stack per env, Nginx/SSL, GitHub Actions CI/CD, Cloudflare R2 + Backblaze B2 backups, Sentry',
-        id: 'Infra dikelola sendiri: Docker stack 7-container per env, Nginx/SSL, GitHub Actions CI/CD, backup Cloudflare R2 + Backblaze B2, Sentry',
+        en: 'Self-managed infra: a 7-container Docker stack per env, Nginx and SSL, GitHub Actions CI/CD, Cloudflare R2 and Backblaze B2 backups, Sentry',
+        id: 'Infra dikelola sendiri: Docker stack 7-container per env, Nginx dan SSL, GitHub Actions CI/CD, backup Cloudflare R2 dan Backblaze B2, Sentry',
       },
       {
-        en: 'Realtime chat (Laravel Reverb), WhatsApp OTP, idempotent 2-stage withdrawal approvals and DB-driven feature flags',
+        en: 'Realtime chat (Laravel Reverb), WhatsApp OTP, idempotent 2-stage withdrawal approvals, and DB-driven feature flags',
         id: 'Chat realtime (Laravel Reverb), WhatsApp OTP, approval withdrawal 2-tahap yang idempotent, dan feature flag berbasis database',
       },
     ],
@@ -49,17 +49,70 @@ export const projects: Project[] = [
     metrics: [
       { value: '484', label: { en: 'Automated tests', id: 'Automated test' } },
       { value: '1,371', label: { en: 'Assertions', id: 'Assertion' } },
-      { value: 'End-to-end', label: { en: 'Backend · Infra · CMS', id: 'Backend · Infra · CMS' } },
+      { value: '26k+', label: { en: 'Users served', id: 'User dilayani' } },
     ],
     logo: '/hwg-logo.png',
     accent: '#d7a94e',
     featured: true,
     links: [
       {
-        label: { en: 'Under NDA — walkthrough on request', id: 'Under NDA — walkthrough kalau diminta' },
+        label: { en: 'Under NDA, walkthrough on request', id: 'Under NDA, walkthrough kalau diminta' },
         href: 'mailto:Irfannurroja28@gmail.com?subject=Reparty%20walkthrough',
         icon: 'lock',
       },
+    ],
+  },
+  {
+    id: 'kuras',
+    name: 'Kuras',
+    category: { en: 'Desktop App · CLI', id: 'Aplikasi Desktop · CLI' },
+    year: '2026',
+    status: 'Live',
+    role: {
+      en: 'Solo Developer: Rust + Tauri + Vue',
+      id: 'Solo Developer: Rust + Tauri + Vue',
+    },
+    tagline: {
+      en: 'A cross-platform disk cleaner that shows you what it will delete before it touches anything.',
+      id: 'Disk cleaner lintas platform yang nunjukin apa yang bakal dihapus sebelum menyentuh apa pun.',
+    },
+    problem: {
+      en: 'Most disk cleaners either hide what they are about to remove or run too slowly to be worth it. I wanted one that scans fast and never deletes something I did not agree to.',
+      id: 'Kebanyakan disk cleaner suka nyembunyiin apa yang mau dihapus, atau jalannya lambat sampai nggak worth it. Saya pengen yang scan-nya cepat dan nggak pernah menghapus sesuatu yang belum saya setujui.',
+    },
+    solution: {
+      en: 'Kuras scans the disk in parallel with jwalk and rayon, previews every change as a dry run first, and keeps safety blocklists so system paths never get touched. It is built with Rust and Tauri v2, with a Vue 3 and TypeScript interface, and runs on both macOS and Windows from one codebase.',
+      id: 'Kuras men-scan disk secara paralel pakai jwalk dan rayon, menampilkan setiap perubahan lewat dry-run dulu, dan punya blocklist keamanan supaya path sistem nggak pernah tersentuh. Dibangun dengan Rust dan Tauri v2, dengan interface Vue 3 dan TypeScript, dan jalan di macOS maupun Windows dari satu codebase.',
+    },
+    highlights: [
+      {
+        en: 'Parallel disk scanning with jwalk and rayon for fast results on large drives',
+        id: 'Scan disk paralel pakai jwalk dan rayon biar cepat di drive besar',
+      },
+      {
+        en: 'Dry-run preview so you see every change before anything is deleted',
+        id: 'Preview dry-run supaya kelihatan setiap perubahan sebelum ada yang dihapus',
+      },
+      {
+        en: 'Safety blocklists that keep system paths off limits',
+        id: 'Blocklist keamanan yang menjaga path sistem tetap aman',
+      },
+      {
+        en: 'One codebase for macOS and Windows via Tauri v2',
+        id: 'Satu codebase untuk macOS dan Windows lewat Tauri v2',
+      },
+    ],
+    stack: ['Rust', 'Tauri v2', 'Vue 3', 'TypeScript', 'jwalk', 'rayon'],
+    metrics: [
+      { value: 'Rust', label: { en: 'Tauri v2 core', id: 'Core Tauri v2' } },
+      { value: '2 OS', label: { en: 'macOS & Windows', id: 'macOS & Windows' } },
+      { value: 'Dry-run', label: { en: 'Safe by default', id: 'Aman secara default' } },
+    ],
+    image: '/projects/kuras.png',
+    accent: '#e07a5f',
+    featured: true,
+    links: [
+      { label: { en: 'View on GitHub', id: 'Lihat di GitHub' }, href: 'https://github.com/Fanjaa/kuras', icon: 'github' },
     ],
   },
   {
@@ -69,20 +122,20 @@ export const projects: Project[] = [
     year: '2025',
     status: 'Private',
     role: {
-      en: 'Mobile & Backend Engineer — NestJS + Flutter',
-      id: 'Mobile & Backend Engineer — NestJS + Flutter',
+      en: 'Mobile & Backend Developer, NestJS + Flutter',
+      id: 'Mobile & Backend Developer, NestJS + Flutter',
     },
     tagline: {
-      en: 'Attendance, leave and payroll for real employees — end to end.',
-      id: 'Absensi, cuti, dan payroll buat karyawan beneran — end to end.',
+      en: 'Attendance, leave, and payroll for real employees, built end to end.',
+      id: 'Absensi, cuti, dan payroll buat karyawan beneran, dibangun end to end.',
     },
     problem: {
       en: 'HR teams ran attendance, leave, overtime, payroll and reporting across disconnected legacy systems and several databases. It was manual, error-prone, and there was no real-time visibility for employees or approvers.',
       id: 'Tim HR menjalankan absensi, cuti, lembur, payroll, dan reporting di beberapa sistem legacy yang terpisah-pisah dan beberapa database. Prosesnya manual, rawan error, dan nggak ada visibility realtime buat karyawan maupun approver.',
     },
     solution: {
-      en: 'An end-to-end HRIS: NestJS services behind a Flutter app. Employees check in with face recognition, request leave and overtime, and see approvals in real time; payroll and reports are generated from the same source of truth and synced back to the existing HRIS.',
-      id: 'HRIS end-to-end: service NestJS di belakang aplikasi Flutter. Karyawan check-in dengan face recognition, mengajukan cuti dan lembur, serta melihat approval secara realtime; payroll dan report di-generate dari source of truth yang sama dan di-sync balik ke HRIS yang sudah ada.',
+      en: 'An end-to-end HRIS: NestJS services behind a Flutter app. Employees check in with face recognition, request leave and overtime, and see approvals in real time. Payroll and reports are generated from the same source of truth and synced back to the existing HRIS.',
+      id: 'HRIS end-to-end: service NestJS di belakang aplikasi Flutter. Karyawan check-in dengan face recognition, mengajukan cuti dan lembur, serta melihat approval secara realtime. Payroll dan report di-generate dari source of truth yang sama dan di-sync balik ke HRIS yang sudah ada.',
     },
     highlights: [
       {
@@ -112,7 +165,7 @@ export const projects: Project[] = [
     featured: true,
     links: [
       {
-        label: { en: 'Company project — walkthrough on request', id: 'Proyek company — walkthrough kalau diminta' },
+        label: { en: 'Company project, walkthrough on request', id: 'Proyek company, walkthrough kalau diminta' },
         href: 'mailto:Irfannurroja28@gmail.com?subject=HRIS%20walkthrough',
         icon: 'lock',
       },
@@ -124,7 +177,7 @@ export const projects: Project[] = [
     category: { en: 'Web App', id: 'Aplikasi Web' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'Search the movie universe with instant, dynamic results.',
       id: 'Jelajahi semesta film dengan hasil yang instan dan dinamis.',
@@ -162,7 +215,7 @@ export const projects: Project[] = [
     category: { en: 'Frontend', id: 'Frontend' },
     year: '2025',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'Pixel-perfect slicing with motion that earns its place.',
       id: 'Slicing pixel-perfect dengan animasi yang beneran fungsional, bukan sekadar hiasan.',
@@ -190,7 +243,7 @@ export const projects: Project[] = [
     category: { en: 'Landing Page', id: 'Landing Page' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'A club landing page built around news and events.',
       id: 'Landing page klub yang dibangun seputar berita dan acara.',
@@ -218,7 +271,7 @@ export const projects: Project[] = [
     category: { en: 'Web App', id: 'Aplikasi Web' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
       en: 'A responsive AI chat interface wired to the Gemini API.',
       id: 'Interface chat AI yang responsive dan terhubung ke Gemini API.',
@@ -247,18 +300,18 @@ export const projects: Project[] = [
     category: { en: 'Frontend', id: 'Frontend' },
     year: '2024',
     status: 'Live',
-    role: { en: 'Frontend Engineer', id: 'Frontend Engineer' },
+    role: { en: 'Frontend Developer', id: 'Frontend Developer' },
     tagline: {
-      en: 'A pure-CSS responsive bento layout — a Frontend Mentor challenge.',
-      id: 'Layout bento responsive dengan pure CSS — challenge Frontend Mentor.',
+      en: 'A pure-CSS responsive bento layout, built as a Frontend Mentor challenge.',
+      id: 'Layout bento responsive dengan pure CSS, dikerjakan sebagai challenge Frontend Mentor.',
     },
     problem: {
       en: 'Solve a responsive bento-grid challenge with CSS alone, no framework.',
       id: 'Menyelesaikan challenge bento-grid responsive hanya dengan CSS, tanpa framework.',
     },
     solution: {
-      en: 'A responsive bento layout built with pure, modern CSS as a Frontend Mentor challenge solution — a study in getting grid and spacing right by hand.',
-      id: 'Layout bento responsive yang dibangun dengan pure CSS modern sebagai solusi challenge Frontend Mentor — latihan menata grid dan spacing dengan tepat secara manual.',
+      en: 'A responsive bento layout built with pure, modern CSS as a Frontend Mentor challenge solution, a study in getting grid and spacing right by hand.',
+      id: 'Layout bento responsive yang dibangun dengan pure CSS modern sebagai solusi challenge Frontend Mentor, latihan menata grid dan spacing dengan tepat secara manual.',
     },
     highlights: [
       { en: 'Pure CSS, no framework', id: 'Pure CSS, tanpa framework' },
