@@ -21,8 +21,8 @@ export const profile = {
     id: 'Saya membangun sistem yang benar-benar dijalankan perusahaan.',
   },
   intro: {
-    en: 'A backend developer from Tangerang who builds and runs production systems from end to end: Laravel APIs, payment escrow, layered security, and the Docker infrastructure they live on. Right now I’m the backend developer behind Reparty, a social party app where real money moves, so there’s no room to get the details wrong.',
-    id: 'Backend developer dari Tangerang yang membangun sekaligus menjalankan sistem produksi dari hulu ke hilir: API Laravel, escrow pembayaran, keamanan berlapis, sampai infrastruktur Docker tempat semuanya berjalan. Saat ini saya backend developer di balik Reparty, aplikasi social party tempat uang sungguhan berpindah, jadi nggak ada ruang buat salah di detail.',
+    en: 'A backend developer from Tangerang. I build the engine behind an app — the part users never see but rely on every time money moves or data gets saved — and I keep it running in production. Right now I’m the backend developer behind Reparty, a social party app at Holywings where real money changes hands, so there’s no room to get the details wrong.',
+    id: 'Backend developer dari Tangerang. Saya membangun mesin di balik sebuah aplikasi — bagian yang nggak kelihatan user tapi dipakai tiap kali uang berpindah atau data disimpan — dan menjaganya tetap jalan di production. Saat ini saya backend developer di balik Reparty, aplikasi social party di Holywings tempat uang sungguhan berpindah tangan, jadi nggak ada ruang buat salah di detail.',
   },
 } as const
 

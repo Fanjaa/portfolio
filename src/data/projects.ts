@@ -6,7 +6,7 @@ export const projects: Project[] = [
     name: 'Reparty',
     category: { en: 'Backend · Infrastructure', id: 'Backend · Infrastructure' },
     year: '2026',
-    status: 'Private',
+    status: 'Live',
     role: {
       en: 'Backend Developer: backend, infra, security, CMS',
       id: 'Backend Developer: backend, infra, keamanan, CMS',
@@ -51,12 +51,13 @@ export const projects: Project[] = [
       { value: '1,371', label: { en: 'Assertions', id: 'Assertion' } },
       { value: '26k+', label: { en: 'Users served', id: 'User dilayani' } },
     ],
+    image: '/projects/reparty.png',
     logo: '/hwg-logo.png',
     accent: '#d7a94e',
     featured: true,
     links: [
       {
-        label: { en: 'Under NDA, walkthrough on request', id: 'Under NDA, walkthrough kalau diminta' },
+        label: { en: 'Code under NDA — walkthrough on request', id: 'Kode under NDA — walkthrough kalau diminta' },
         href: 'mailto:Irfannurroja28@gmail.com?subject=Reparty%20walkthrough',
         icon: 'lock',
       },
@@ -126,16 +127,16 @@ export const projects: Project[] = [
       id: 'Mobile & Backend Developer, NestJS + Flutter',
     },
     tagline: {
-      en: 'Attendance, leave, and payroll for real employees, built end to end.',
-      id: 'Absensi, cuti, dan payroll buat karyawan beneran, dibangun end to end.',
+      en: 'Attendance, leave, and payroll for real employees, built from the ground up.',
+      id: 'Absensi, cuti, dan payroll buat karyawan beneran, dibangun dari nol.',
     },
     problem: {
       en: 'HR teams ran attendance, leave, overtime, payroll and reporting across disconnected legacy systems and several databases. It was manual, error-prone, and there was no real-time visibility for employees or approvers.',
       id: 'Tim HR menjalankan absensi, cuti, lembur, payroll, dan reporting di beberapa sistem legacy yang terpisah-pisah dan beberapa database. Prosesnya manual, rawan error, dan nggak ada visibility realtime buat karyawan maupun approver.',
     },
     solution: {
-      en: 'An end-to-end HRIS: NestJS services behind a Flutter app. Employees check in with face recognition, request leave and overtime, and see approvals in real time. Payroll and reports are generated from the same source of truth and synced back to the existing HRIS.',
-      id: 'HRIS end-to-end: service NestJS di belakang aplikasi Flutter. Karyawan check-in dengan face recognition, mengajukan cuti dan lembur, serta melihat approval secara realtime. Payroll dan report di-generate dari source of truth yang sama dan di-sync balik ke HRIS yang sudah ada.',
+      en: 'A full HRIS: NestJS services behind a Flutter app. Employees check in with face recognition, request leave and overtime, and see approvals in real time. Payroll and reports are generated from the same source of truth and synced back to the existing HRIS.',
+      id: 'HRIS lengkap: service NestJS di belakang aplikasi Flutter. Karyawan check-in dengan face recognition, mengajukan cuti dan lembur, serta melihat approval secara realtime. Payroll dan report di-generate dari source of truth yang sama dan di-sync balik ke HRIS yang sudah ada.',
     },
     highlights: [
       {
@@ -168,6 +169,64 @@ export const projects: Project[] = [
         label: { en: 'Company project, walkthrough on request', id: 'Proyek company, walkthrough kalau diminta' },
         href: 'mailto:Irfannurroja28@gmail.com?subject=HRIS%20walkthrough',
         icon: 'lock',
+      },
+    ],
+  },
+  {
+    id: 'dental',
+    name: 'Dental Clinic',
+    category: { en: 'Frontend · Product UI', id: 'Frontend · UI Produk' },
+    year: '2026',
+    status: 'Live',
+    role: {
+      en: 'Design & Frontend — the UI; backend built on request',
+      id: 'Desain & Frontend — UI-nya; backend dibangun kalau diminta',
+    },
+    tagline: {
+      en: 'A full dental-clinic interface, both sides: online booking for patients and a management dashboard for the clinic. This is the live UI — the system behind it, I build on request.',
+      id: 'Interface klinik gigi yang lengkap, dua sisi: booking online buat pasien dan dashboard manajemen buat klinik. Ini UI-nya yang sudah live — sistem di baliknya saya bangun kalau diminta.',
+    },
+    problem: {
+      en: 'Most small clinics still run appointments over chat and paper books, and patients have no easy way to see open slots or book online. I wanted to show, start to finish, what a clean digital front could feel like for both sides of the desk — the patient and the clinic.',
+      id: 'Kebanyakan klinik kecil masih urus janji temu lewat chat dan buku catatan, dan pasien nggak punya cara gampang buat lihat slot kosong atau booking online. Saya ingin menunjukkan, dari awal sampai akhir, gimana rasanya sebuah front digital yang rapi untuk kedua sisi meja — pasien dan klinik.',
+    },
+    solution: {
+      en: 'A complete Vue 3 + TailwindCSS interface covering both sides: a patient-facing flow to browse services, pick a dentist and a time, and book; and a clinic dashboard for appointments, patient records, schedules and billing. It is a working, responsive UI — built deliberately so the system underneath (auth, database, payments, notifications) can be wired up to it when a client wants the real thing.',
+      id: 'Interface lengkap Vue 3 + TailwindCSS yang mencakup dua sisi: flow pasien buat lihat layanan, pilih dokter dan jadwal, lalu booking; dan dashboard klinik buat janji temu, data pasien, jadwal, dan billing. Ini UI yang beneran jalan dan responsive — sengaja dibangun supaya sistem di baliknya (auth, database, payment, notifikasi) bisa dipasang kalau klien mau versi aslinya.',
+    },
+    highlights: [
+      {
+        en: 'Patient side: browse services, pick a dentist and slot, and run through an online booking flow',
+        id: 'Sisi pasien: lihat layanan, pilih dokter dan slot, lalu jalani flow booking online',
+      },
+      {
+        en: 'Clinic side: appointment calendar, patient records, doctor schedules, and billing views',
+        id: 'Sisi klinik: kalender janji temu, data pasien, jadwal dokter, dan tampilan billing',
+      },
+      {
+        en: 'Built in Vue 3, TypeScript and TailwindCSS — fully responsive, clean on phone and desktop',
+        id: 'Dibangun pakai Vue 3, TypeScript, dan TailwindCSS — fully responsive, rapi di HP maupun desktop',
+      },
+      {
+        en: 'Shipped as a live, clickable UI; the full backend is built to order',
+        id: 'Dirilis sebagai UI yang live dan bisa diklik; backend lengkapnya dibangun sesuai pesanan',
+      },
+    ],
+    stack: ['Vue 3', 'TypeScript', 'TailwindCSS', 'Vite'],
+    metrics: [
+      { value: '2-in-1', label: { en: 'Patient & clinic', id: 'Pasien & klinik' } },
+      { value: 'Live', label: { en: 'Clickable demo', id: 'Demo bisa diklik' } },
+      { value: 'Responsive', label: { en: 'Phone & desktop', id: 'HP & desktop' } },
+    ],
+    image: '/projects/dental.png',
+    accent: '#45a06a',
+    featured: true,
+    links: [
+      { label: { en: 'Open live UI', id: 'Buka UI live' }, href: 'https://dental.fanja.web.id', icon: 'arrow-up-right' },
+      {
+        label: { en: 'Want the full system?', id: 'Mau sistem lengkapnya?' },
+        href: 'mailto:Irfannurroja28@gmail.com?subject=Dental%20clinic%20system',
+        icon: 'mail',
       },
     ],
   },

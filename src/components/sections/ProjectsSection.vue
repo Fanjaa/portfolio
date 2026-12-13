@@ -18,8 +18,8 @@ const rest = computed(() => projects.filter((p) => !p.featured))
     :title="t({ en: 'Things I’ve built and shipped', id: 'Yang sudah saya bangun dan rilis' })"
     :lead="
       t({
-        en: 'Systems I built and shipped end to end, from Reparty and an HRIS platform to Kuras, plus a few smaller builds. Open any card for the story behind it.',
-        id: 'Sistem yang saya bangun dan rilis end to end, dari Reparty dan platform HRIS sampai Kuras, plus beberapa build kecil lainnya. Buka kartunya buat lihat cerita di baliknya.',
+        en: 'Real systems I’ve built and shipped — from Reparty and an HRIS platform to Kuras. Each card opens into the story: what the problem was, and what I built to fix it. No technical background needed to follow along.',
+        id: 'Sistem nyata yang sudah saya bangun dan rilis — dari Reparty dan platform HRIS sampai Kuras. Tiap kartu bisa dibuka buat lihat ceritanya: masalahnya apa, dan apa yang saya bangun buat memperbaikinya. Nggak perlu latar belakang teknis buat ngikutin.',
       })
     "
   >
