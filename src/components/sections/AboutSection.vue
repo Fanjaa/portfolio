@@ -1,7 +1,6 @@
 <script setup lang="ts">
 import SectionShell from '@/components/ui/SectionShell.vue'
 import RevealItem from '@/components/ui/RevealItem.vue'
-import AppIcon from '@/components/icons/AppIcon.vue'
 import { profile } from '@/data/profile'
 import { t } from '@/i18n'
 </script>
@@ -11,7 +10,7 @@ import { t } from '@/i18n'
     id="about"
     :eyebrow="{ en: 'About', id: 'Tentang' }"
     index="01"
-    :title="{ en: 'Backend that reaches the user’s screen.', id: 'Backend yang sampai ke layar pengguna.' }"
+    :title="{ en: 'I work behind the scenes of an app', id: 'Saya kerja di balik layar aplikasi' }"
   >
     <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
       <!-- Story -->
@@ -19,8 +18,8 @@ import { t } from '@/i18n'
         <RevealItem>
           <p class="text-lead text-ink text-pretty">
             {{ t({
-              en: 'Most of what I build is invisible on purpose. If the payment goes through, the data stays correct, and the app is still running at 2am, that quiet part is mine.',
-              id: 'Sebagian besar yang saya bangun memang nggak kelihatan — dan itu disengaja. Kalau pembayaran berhasil, datanya tetap benar, dan aplikasinya masih jalan jam 2 pagi, bagian sunyi itulah tanggung jawab saya.',
+              en: 'I work on the back of an app: the part that handles payments, stores data, and keeps everything secure. Users never see it. But if it breaks, the whole app breaks, so that part is mine to get right.',
+              id: 'Saya kerja di bagian belakang aplikasi: yang ngurus pembayaran, nyimpan data, dan jaga keamanan. User nggak pernah lihat bagian ini. Tapi kalau rusak, seluruh aplikasi ikut rusak, jadi bagian itu yang harus saya bikin benar.',
             }) }}
           </p>
         </RevealItem>
@@ -28,8 +27,8 @@ import { t } from '@/i18n'
         <RevealItem :delay="80">
           <p class="mt-6 text-ink-muted leading-relaxed text-pretty">
             {{ t({
-              en: 'Take Reparty, the one I’m on now: people pay to host and join parties, so real money moves between strangers. The moment that happens, “almost right” stops being good enough — so I handle the payments, the security, and the servers it runs on, and I make sure the awkward edge cases hold before anyone ever feels them.',
-              id: 'Ambil contoh Reparty, yang saya kerjakan sekarang: orang membayar buat nge-host dan ikut party, jadi uang beneran berpindah antar orang asing. Begitu itu terjadi, “hampir benar” nggak lagi cukup — jadi saya pegang pembayaran, keamanan, dan server tempatnya jalan, dan memastikan edge case yang rumit sudah aman sebelum user sempat merasakannya.',
+              en: 'Right now I handle the backend for Reparty, a social party app at Holywings. People pay to create and join parties, so there is real money moving through it. I build the payments, the security, and the servers, and I make sure nothing goes wrong while someone’s money is still in the system.',
+              id: 'Sekarang saya pegang backend Reparty, aplikasi social party di Holywings. Orang bayar buat bikin dan ikut party, jadi ada uang beneran yang jalan di dalamnya. Saya yang bangun pembayaran, keamanan, dan servernya, dan mastiin nggak ada yang salah selama uang orang masih ada di sistem.',
             }) }}
           </p>
         </RevealItem>
@@ -37,8 +36,8 @@ import { t } from '@/i18n'
         <RevealItem :delay="160">
           <p class="mt-6 text-ink-muted leading-relaxed text-pretty">
             {{ t({
-              en: 'Before Reparty I built HRIS platforms — the systems a company uses to run attendance and payroll, where the numbers have to be exact. A lot of that work is fitting cleanly into software a company already depends on, without breaking what’s there. I care less about chasing the newest framework and more about the thing still working reliably a year from now.',
-              id: 'Sebelum Reparty saya membangun platform HRIS — sistem yang dipakai perusahaan buat mengelola absensi dan payroll, di mana angkanya harus presisi. Banyak dari kerjaan itu soal menyatu rapi dengan software yang sudah diandalkan perusahaan, tanpa merusak yang ada. Saya nggak terlalu ngejar framework terbaru; yang lebih saya pedulikan adalah sistem yang tetap jalan andal setahun ke depan.',
+              en: 'Before Reparty I built HRIS systems: attendance, leave, and payroll for companies, where the numbers have to be exact. A lot of the work is connecting new features to software a company already uses, without breaking the old parts. What matters to me is not the newest framework, but a system that still runs correctly a year from now.',
+              id: 'Sebelum Reparty saya bangun sistem HRIS: absensi, cuti, dan payroll buat perusahaan, di mana angkanya harus pas. Banyak kerjaannya soal nyambungin fitur baru ke software yang sudah dipakai perusahaan, tanpa ngerusak bagian lama. Buat saya yang penting bukan framework paling baru, tapi sistem yang setahun lagi masih jalan dengan benar.',
             }) }}
           </p>
         </RevealItem>

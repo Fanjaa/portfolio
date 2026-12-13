@@ -64,7 +64,7 @@ function go(id: string) {
       <a
         href="#home"
         class="group flex items-center gap-2.5"
-        aria-label="Muhammad Irfannurroja — home"
+        aria-label="Muhammad Irfannurroja, home"
         @click.prevent="go('home')"
       >
         <img

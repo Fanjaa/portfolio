@@ -49,8 +49,8 @@ export const experience: ExperienceItem[] = [
     logo: '/shn-logo.png',
     logoTheme: 'light',
     summary: {
-      en: 'Built HRIS platforms — a NestJS backend and a Flutter app — where attendance and payroll had to be exact.',
-      id: 'Membangun platform HRIS — backend NestJS dan aplikasi Flutter — di mana absensi dan payroll harus presisi.',
+      en: 'Built HRIS platforms (a NestJS backend and a Flutter app) where attendance and payroll had to be exact.',
+      id: 'Membangun platform HRIS (backend NestJS dan aplikasi Flutter) di mana absensi dan payroll harus presisi.',
     },
     points: [
       {
