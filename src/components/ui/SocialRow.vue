@@ -12,7 +12,7 @@ withDefaults(defineProps<{ size?: number }>(), { size: 18 })
         :href="s.href"
         target="_blank"
         rel="noopener noreferrer"
-        :aria-label="`${s.label} — ${s.handle}`"
+        :aria-label="`${s.label}, ${s.handle}`"
         :title="s.label"
         class="grid h-10 w-10 place-items-center rounded-full border border-line bg-surface/40 text-ink-muted transition-all duration-300 ease-out-expo hover:-translate-y-0.5 hover:border-accent-line hover:text-accent"
       >

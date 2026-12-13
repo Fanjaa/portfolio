@@ -49,8 +49,8 @@ export const expertise: Expertise[] = [
     icon: 'shield',
     title: { en: 'Security & Infrastructure', id: 'Keamanan & Infrastruktur' },
     blurb: {
-      en: 'Building it and running it myself — locked down, backed up, and rebuildable from scratch.',
-      id: 'Bangun sekaligus operasikan sendiri — terkunci rapat, ada backup, dan bisa dibangun ulang dari nol.',
+      en: 'Building it and running it myself. Locked down, backed up, and rebuildable from scratch.',
+      id: 'Bangun sekaligus operasikan sendiri. Terkunci rapat, ada backup, dan bisa dibangun ulang dari nol.',
     },
     points: [
       {

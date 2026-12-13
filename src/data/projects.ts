@@ -57,7 +57,7 @@ export const projects: Project[] = [
     featured: true,
     links: [
       {
-        label: { en: 'Code under NDA — walkthrough on request', id: 'Kode under NDA — walkthrough kalau diminta' },
+        label: { en: 'Code under NDA, walkthrough on request', id: 'Kode under NDA, walkthrough kalau diminta' },
         href: 'mailto:Irfannurroja28@gmail.com?subject=Reparty%20walkthrough',
         icon: 'lock',
       },
@@ -179,20 +179,20 @@ export const projects: Project[] = [
     year: '2026',
     status: 'Live',
     role: {
-      en: 'Design & Frontend — the UI; backend built on request',
-      id: 'Desain & Frontend — UI-nya; backend dibangun kalau diminta',
+      en: 'Design & Frontend: the UI. Backend built on request',
+      id: 'Desain & Frontend: UI-nya. Backend dibangun kalau diminta',
     },
     tagline: {
-      en: 'A full dental-clinic interface, both sides: online booking for patients and a management dashboard for the clinic. This is the live UI — the system behind it, I build on request.',
-      id: 'Interface klinik gigi yang lengkap, dua sisi: booking online buat pasien dan dashboard manajemen buat klinik. Ini UI-nya yang sudah live — sistem di baliknya saya bangun kalau diminta.',
+      en: 'A full dental-clinic interface, both sides: online booking for patients and a management dashboard for the clinic. This is the live UI. The system behind it, I build on request.',
+      id: 'Interface klinik gigi yang lengkap, dua sisi: booking online buat pasien dan dashboard manajemen buat klinik. Ini UI-nya yang sudah live. Sistem di baliknya saya bangun kalau diminta.',
     },
     problem: {
-      en: 'Most small clinics still run appointments over chat and paper books, and patients have no easy way to see open slots or book online. I wanted to show, start to finish, what a clean digital front could feel like for both sides of the desk — the patient and the clinic.',
-      id: 'Kebanyakan klinik kecil masih urus janji temu lewat chat dan buku catatan, dan pasien nggak punya cara gampang buat lihat slot kosong atau booking online. Saya ingin menunjukkan, dari awal sampai akhir, gimana rasanya sebuah front digital yang rapi untuk kedua sisi meja — pasien dan klinik.',
+      en: 'Most small clinics still run appointments over chat and paper books, and patients have no easy way to see open slots or book online. I wanted to show, start to finish, what a clean digital front could feel like for both sides of the desk: the patient and the clinic.',
+      id: 'Kebanyakan klinik kecil masih urus janji temu lewat chat dan buku catatan, dan pasien nggak punya cara gampang buat lihat slot kosong atau booking online. Saya ingin menunjukkan, dari awal sampai akhir, gimana rasanya sebuah front digital yang rapi untuk kedua sisi meja: pasien dan klinik.',
     },
     solution: {
-      en: 'A complete Vue 3 + TailwindCSS interface covering both sides: a patient-facing flow to browse services, pick a dentist and a time, and book; and a clinic dashboard for appointments, patient records, schedules and billing. It is a working, responsive UI — built deliberately so the system underneath (auth, database, payments, notifications) can be wired up to it when a client wants the real thing.',
-      id: 'Interface lengkap Vue 3 + TailwindCSS yang mencakup dua sisi: flow pasien buat lihat layanan, pilih dokter dan jadwal, lalu booking; dan dashboard klinik buat janji temu, data pasien, jadwal, dan billing. Ini UI yang beneran jalan dan responsive — sengaja dibangun supaya sistem di baliknya (auth, database, payment, notifikasi) bisa dipasang kalau klien mau versi aslinya.',
+      en: 'A complete Vue 3 + TailwindCSS interface covering both sides: a patient-facing flow to browse services, pick a dentist and a time, and book; and a clinic dashboard for appointments, patient records, schedules and billing. It is a working, responsive UI, built deliberately so the system underneath (auth, database, payments, notifications) can be wired up to it when a client wants the real thing.',
+      id: 'Interface lengkap Vue 3 + TailwindCSS yang mencakup dua sisi: flow pasien buat lihat layanan, pilih dokter dan jadwal, lalu booking; dan dashboard klinik buat janji temu, data pasien, jadwal, dan billing. Ini UI yang beneran jalan dan responsive, sengaja dibangun supaya sistem di baliknya (auth, database, payment, notifikasi) bisa dipasang kalau klien mau versi aslinya.',
     },
     highlights: [
       {
@@ -204,8 +204,8 @@ export const projects: Project[] = [
         id: 'Sisi klinik: kalender janji temu, data pasien, jadwal dokter, dan tampilan billing',
       },
       {
-        en: 'Built in Vue 3, TypeScript and TailwindCSS — fully responsive, clean on phone and desktop',
-        id: 'Dibangun pakai Vue 3, TypeScript, dan TailwindCSS — fully responsive, rapi di HP maupun desktop',
+        en: 'Built in Vue 3, TypeScript and TailwindCSS. Fully responsive, clean on phone and desktop',
+        id: 'Dibangun pakai Vue 3, TypeScript, dan TailwindCSS. Fully responsive, rapi di HP maupun desktop',
       },
       {
         en: 'Shipped as a live, clickable UI; the full backend is built to order',

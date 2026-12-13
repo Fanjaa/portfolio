@@ -10,7 +10,7 @@ import { t } from '@/i18n'
     id="expertise"
     :eyebrow="{ en: 'Expertise', id: 'Keahlian' }"
     index="02"
-    :title="{ en: 'What I build — and can build for you', id: 'Yang saya bangun — dan bisa saya bangun untuk Anda' }"
+    :title="{ en: 'What I build, and can build for you', id: 'Yang saya bangun, dan bisa saya bangun untuk Anda' }"
     :lead="{
       en: 'Four areas I build and run in production. In plain terms: the parts of an app that aren’t allowed to fail. The simple summary is up top on each card; the technical detail sits underneath.',
       id: 'Empat area yang saya bangun dan jalankan di production. Gampangnya: bagian-bagian aplikasi yang nggak boleh gagal. Ringkasan sederhananya ada di atas tiap kartu; detail teknisnya di bawahnya.',
