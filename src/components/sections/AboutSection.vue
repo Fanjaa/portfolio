@@ -3,7 +3,6 @@ import SectionShell from '@/components/ui/SectionShell.vue'
 import RevealItem from '@/components/ui/RevealItem.vue'
 import AppIcon from '@/components/icons/AppIcon.vue'
 import { profile } from '@/data/profile'
-import { stats } from '@/data/achievements'
 import { t } from '@/i18n'
 </script>
 
@@ -18,14 +17,19 @@ import { t } from '@/i18n'
       <!-- Story -->
       <div class="lg:col-span-7">
         <RevealItem>
-          <p class="text-lead text-ink text-pretty">{{ t(profile.intro) }}</p>
+          <p class="text-lead text-ink text-pretty">
+            {{ t({
+              en: 'Most of what I build is invisible on purpose. If the payment goes through, the data stays correct, and the app is still running at 2am, that quiet part is mine.',
+              id: 'Sebagian besar yang saya bangun memang nggak kelihatan — dan itu disengaja. Kalau pembayaran berhasil, datanya tetap benar, dan aplikasinya masih jalan jam 2 pagi, bagian sunyi itulah tanggung jawab saya.',
+            }) }}
+          </p>
         </RevealItem>
 
         <RevealItem :delay="80">
           <p class="mt-6 text-ink-muted leading-relaxed text-pretty">
             {{ t({
-              en: 'I’m based in Tangerang, and right now I’m the backend developer behind Reparty, a social party app at Holywings where real money moves between hosts and guests. I own it end to end: the Laravel API, the payment and escrow flows on Xendit, the security around them, and the Docker infrastructure it all runs on. It’s the kind of work where a rounding error is not an option, because someone’s payout depends on the edge cases holding.',
-              id: 'Saya berbasis di Kota Tangerang, dan saat ini jadi backend developer di balik Reparty, aplikasi social party di Holywings tempat uang sungguhan berpindah antara host dan tamu. Saya pegang end to end: API Laravel, flow payment dan escrow di Xendit, keamanan di sekitarnya, sampai infrastruktur Docker tempat semuanya jalan. Ini tipe kerjaan di mana rounding error nggak ada tempatnya, karena payout seseorang bergantung pada apakah edge case-nya benar-benar ke-handle.',
+              en: 'Take Reparty, the one I’m on now: people pay to host and join parties, so real money moves between strangers. The moment that happens, “almost right” stops being good enough — so I handle the payments, the security, and the servers it runs on, and I make sure the awkward edge cases hold before anyone ever feels them.',
+              id: 'Ambil contoh Reparty, yang saya kerjakan sekarang: orang membayar buat nge-host dan ikut party, jadi uang beneran berpindah antar orang asing. Begitu itu terjadi, “hampir benar” nggak lagi cukup — jadi saya pegang pembayaran, keamanan, dan server tempatnya jalan, dan memastikan edge case yang rumit sudah aman sebelum user sempat merasakannya.',
             }) }}
           </p>
         </RevealItem>
@@ -33,25 +37,10 @@ import { t } from '@/i18n'
         <RevealItem :delay="160">
           <p class="mt-6 text-ink-muted leading-relaxed text-pretty">
             {{ t({
-              en: 'Before Reparty I built HRIS platforms end to end, NestJS services behind a Flutter app, where attendance and payroll had to be exact. A lot of that work is about fitting into what already exists: integrating cleanly with legacy systems, keeping databases in sync, and treating correctness as the feature rather than an afterthought. I care less about the newest framework and more about the thing still running reliably a year from now.',
-              id: 'Sebelum Reparty saya membangun platform HRIS secara end to end, service NestJS di belakang aplikasi Flutter, di mana absensi dan payroll harus presisi. Banyak dari kerjaan itu soal menyesuaikan diri dengan yang sudah ada: integrasi rapi dengan sistem legacy, jaga database tetap sinkron, dan memperlakukan correctness sebagai fitur, bukan afterthought. Saya nggak terlalu ngejar framework terbaru; yang lebih saya pedulikan adalah sistem yang tetap jalan andal setahun ke depan.',
+              en: 'Before Reparty I built HRIS platforms — the systems a company uses to run attendance and payroll, where the numbers have to be exact. A lot of that work is fitting cleanly into software a company already depends on, without breaking what’s there. I care less about chasing the newest framework and more about the thing still working reliably a year from now.',
+              id: 'Sebelum Reparty saya membangun platform HRIS — sistem yang dipakai perusahaan buat mengelola absensi dan payroll, di mana angkanya harus presisi. Banyak dari kerjaan itu soal menyatu rapi dengan software yang sudah diandalkan perusahaan, tanpa merusak yang ada. Saya nggak terlalu ngejar framework terbaru; yang lebih saya pedulikan adalah sistem yang tetap jalan andal setahun ke depan.',
             }) }}
           </p>
-        </RevealItem>
-
-        <!-- Stats — evidence strip -->
-        <RevealItem :delay="220" as="dl" class="mt-12 grid grid-cols-2 gap-x-6 gap-y-8 border-t border-line pt-8 sm:mt-14 sm:gap-x-10">
-          <div v-for="stat in stats" :key="stat.value" class="min-w-0">
-            <dt class="sr-only">{{ t(stat.label) }}</dt>
-            <dd>
-              <span class="block font-mono text-h3 font-semibold tracking-tight text-accent tabular-nums">
-                {{ stat.value }}
-              </span>
-              <span class="mt-2 block text-sm leading-snug text-ink-faint text-pretty">
-                {{ t(stat.label) }}
-              </span>
-            </dd>
-          </div>
         </RevealItem>
       </div>
 

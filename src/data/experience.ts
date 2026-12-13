@@ -10,13 +10,13 @@ export const experience: ExperienceItem[] = [
     logo: '/hwg-logo.png',
     logoTheme: 'dark',
     summary: {
-      en: 'Backend developer for Reparty, building the entire backend, infrastructure, security, and admin CMS end to end.',
-      id: 'Backend developer untuk Reparty, bangun seluruh backend, infrastructure, security, dan CMS admin secara end to end.',
+      en: 'Backend developer for Reparty, building the entire backend, infrastructure, security, and admin CMS myself.',
+      id: 'Backend developer untuk Reparty, membangun sendiri seluruh backend, infrastructure, security, dan CMS admin-nya.',
     },
     points: [
       {
-        en: 'Designed and built a production REST API (Laravel 13 / PostgreSQL) for a social party discovery and hosting app, from end to end.',
-        id: 'Merancang dan membangun REST API production (Laravel 13 / PostgreSQL) untuk aplikasi social party discovery dan hosting, dari hulu ke hilir.',
+        en: 'Designed and built a production REST API (Laravel 13 / PostgreSQL) for a social party discovery and hosting app.',
+        id: 'Merancang dan membangun REST API production (Laravel 13 / PostgreSQL) untuk aplikasi social party discovery dan hosting.',
       },
       {
         en: 'Payments and escrow with Xendit: funds held until a party ends, then released to hosts with dynamic fees, money-conservation invariants, and auto-reconciliation.',
@@ -49,13 +49,13 @@ export const experience: ExperienceItem[] = [
     logo: '/shn-logo.png',
     logoTheme: 'light',
     summary: {
-      en: 'Built HRIS platforms end to end, a NestJS backend and a Flutter app, where attendance and payroll had to be exact.',
-      id: 'Membangun platform HRIS secara end to end, backend NestJS dan mobile Flutter, di mana absensi dan payroll harus presisi.',
+      en: 'Built HRIS platforms — a NestJS backend and a Flutter app — where attendance and payroll had to be exact.',
+      id: 'Membangun platform HRIS — backend NestJS dan aplikasi Flutter — di mana absensi dan payroll harus presisi.',
     },
     points: [
       {
-        en: 'Developed end-to-end HRIS apps (NestJS + Flutter): attendance, leave, overtime, payroll, reports and real-time notifications.',
-        id: 'Mengembangkan aplikasi HRIS end-to-end (NestJS + Flutter): absensi, cuti, lembur, payroll, report, dan notification realtime.',
+        en: 'Developed full HRIS apps (NestJS + Flutter): attendance, leave, overtime, payroll, reports and real-time notifications.',
+        id: 'Mengembangkan aplikasi HRIS lengkap (NestJS + Flutter): absensi, cuti, lembur, payroll, report, dan notification realtime.',
       },
       {
         en: 'Migrated complex payroll to NestJS with query optimization and business-logic refactoring; multi-database leave & attendance calculations.',
