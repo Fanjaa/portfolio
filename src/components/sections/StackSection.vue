@@ -13,8 +13,8 @@ import { t } from '@/i18n'
     index="05"
     :title="{ en: 'Tools I reach for', id: 'Tools yang saya andalkan' }"
     :lead="{
-      en: 'Grouped by where they sit in the system, not by hype.',
-      id: 'Dikelompokkan berdasarkan posisinya di sistem, bukan ikut-ikutan tren.',
+      en: 'Grouped by the job each one does, from the back end to the screen.',
+      id: 'Dikelompokkan berdasarkan tugasnya masing-masing, dari back end sampai ke layar.',
     }"
   >
     <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">

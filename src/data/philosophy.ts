@@ -5,7 +5,7 @@ export const principles: Principle[] = [
     index: '01',
     title: {
       en: 'Ship the whole thing',
-      id: 'Kerjakan tuntas end-to-end',
+      id: 'Kerjakan sampai tuntas',
     },
     body: {
       en: 'I own the path from the container and the database query all the way to the security header on the response. On Reparty that meant backend, infra, security, and the admin CMS, everything except the mobile app.',

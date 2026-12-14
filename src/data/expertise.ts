@@ -5,8 +5,8 @@ export const expertise: Expertise[] = [
     icon: 'server',
     title: { en: 'Backend & APIs', id: 'Backend & API' },
     blurb: {
-      en: 'The engine behind an app that has to handle real business rules, not just store and fetch data.',
-      id: 'Mesin di balik aplikasi yang harus menangani aturan bisnis beneran, bukan sekadar menyimpan dan mengambil data.',
+      en: 'The part of an app that does the real work, not just saves and loads data.',
+      id: 'Bagian aplikasi yang mengerjakan logika sebenarnya, bukan cuma menyimpan dan memuat data.',
     },
     points: [
       {
@@ -27,8 +27,8 @@ export const expertise: Expertise[] = [
     icon: 'wallet',
     title: { en: 'Payments & Money', id: 'Pembayaran & Keuangan' },
     blurb: {
-      en: 'Where a rounding error is a bug report you can’t afford.',
-      id: 'Ranah di mana rounding error sekecil apa pun langsung jadi bug report yang nggak bisa ditoleransi.',
+      en: 'Handling real money, where being off by one cent is a bug you cannot ship.',
+      id: 'Mengurus uang beneran, di mana meleset satu sen pun nggak bisa ditoleransi.',
     },
     points: [
       {
@@ -71,8 +71,8 @@ export const expertise: Expertise[] = [
     icon: 'phone-device',
     title: { en: 'Realtime & Mobile', id: 'Realtime & Mobile' },
     blurb: {
-      en: 'From the service down to the screen a user taps.',
-      id: 'Dari sisi service sampai ke layar yang di-tap user.',
+      en: 'Live updates and the app in the user’s hand.',
+      id: 'Update langsung dan aplikasi yang ada di tangan user.',
     },
     points: [
       {
