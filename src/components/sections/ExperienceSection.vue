@@ -13,8 +13,8 @@ import { t } from '@/i18n'
     index="04"
     :title="{ en: 'Where I’ve shipped', id: 'Tempat saya bikin & rilis produk' }"
     :lead="{
-      en: 'A short trail of the teams, products and problems that shaped how I build.',
-      id: 'Jejak singkat tim, produk, dan problem yang membentuk cara saya ngebangun sistem.',
+      en: 'The teams and products I have worked on, and what each one taught me about building software.',
+      id: 'Tim dan produk yang pernah saya kerjakan, dan apa yang saya pelajari dari masing-masing soal membangun software.',
     }"
   >
     <ol class="relative -my-2" aria-label="Work history, newest first">

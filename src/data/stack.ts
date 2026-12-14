@@ -3,7 +3,7 @@ import type { StackGroup } from './types'
 export const stackGroups: StackGroup[] = [
   {
     name: { en: 'Backend', id: 'Backend' },
-    hint: { en: 'Where the business rules live', id: 'Tempat business rules berada' },
+    hint: { en: 'The logic that runs the app', id: 'Logika yang menjalankan aplikasi' },
     items: [
       { name: 'Laravel', primary: true },
       { name: 'NestJS', primary: true },
@@ -43,7 +43,7 @@ export const stackGroups: StackGroup[] = [
   },
   {
     name: { en: 'Realtime & Mobile', id: 'Realtime & Mobile' },
-    hint: { en: 'From service to the screen', id: 'Dari service sampai ke layar' },
+    hint: { en: 'Live updates and the mobile app', id: 'Update langsung dan aplikasi mobile' },
     items: [
       { name: 'Laravel Reverb', primary: true },
       { name: 'WebSocket' },
@@ -55,7 +55,7 @@ export const stackGroups: StackGroup[] = [
   },
   {
     name: { en: 'Frontend', id: 'Frontend' },
-    hint: { en: 'Interfaces that stay out of the way', id: 'Interface yang nggak menghalangi' },
+    hint: { en: 'The screens people actually use', id: 'Layar yang langsung dipakai orang' },
     items: [
       { name: 'Vue', primary: true },
       { name: 'React' },

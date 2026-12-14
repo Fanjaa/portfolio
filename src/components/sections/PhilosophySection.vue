@@ -12,8 +12,8 @@ import { t } from '@/i18n'
     index="06"
     :title="{ en: 'How I think about the work', id: 'Cara saya memandang pekerjaan' }"
     :lead="{
-      en: `Four principles I don't compromise on, the reasons the systems I build tend to stay standing.`,
-      id: 'Empat prinsip yang tidak saya kompromikan, alasan sistem yang saya bangun cenderung tetap kokoh.',
+      en: `Four rules I don't bend on. They are why the systems I build keep running.`,
+      id: 'Empat aturan yang nggak saya tawar. Itu alasan sistem yang saya bangun tetap jalan.',
     }"
   >
     <div class="grid gap-px overflow-hidden rounded-2xl border border-line bg-line sm:grid-cols-2">
